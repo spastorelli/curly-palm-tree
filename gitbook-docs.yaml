@@ -1,0 +1,32 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: LEGO Explorer
+  structure:
+    - type: section
+      key: section-1
+      title: Histoire & LEGOLAND
+      path: histoire-and-legoland
+      icon: clock-rotate-left
+      default: true
+      condition: visitor.claims.isAlphaUser === true
+      children:
+        - type: space
+          key: space-1
+          title: Histoire & LEGOLAND
+          path: histoire-and-legoland
+          default: true
+          content:
+            directory: ./histoire-and-legoland
+    - type: section
+      key: section-2
+      title: Éducation
+      path: education
+      icon: graduation-cap
+      children:
+        - type: space
+          key: space-2
+          title: Éducation
+          path: education
+          default: true
+          content:
+            directory: ./education
