@@ -2,17 +2,37 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: Testing site in staging
   structure:
-    - type: space
-      key: space-1
-      title: The Return of the King
-      path: the-return-of-the-king
+    - type: section
+      key: section-1
+      title: Testing site in staging
+      path: testing-site-in-staging
       default: true
-      content:
-        directory: ./the-return-of-the-king
-        language: en
-    - type: space
-      key: space-2
-      title: The Two Towers
-      path: the-two-towers
-      content:
-        directory: null
+      children:
+        - type: space
+          key: space-1
+          title: The Return of the King
+          path: the-return-of-the-king
+          default: true
+          content:
+            directory: ./the-return-of-the-king
+            language: en
+        - type: space
+          key: space-2
+          title: The Two Towers
+          path: the-two-towers
+          content:
+            directory: null
+    - type: section
+      key: section-2
+      title: Docs
+      path: docs
+      icon: circle-book-open
+      children:
+        - type: space
+          key: space-3
+          title: Docs
+          path: docs
+          default: true
+          draft: true
+          content:
+            directory: ./docs
