@@ -4,8 +4,10 @@ site:
   structure:
     - type: section
       key: section-1
-      title: Testing site in staging
+      title: Books
       path: testing-site-in-staging
+      description: ""
+      icon: audible
       default: true
       children:
         - type: space
