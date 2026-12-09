@@ -9,6 +9,7 @@ site:
       default: true
       content:
         directory: ./the-return-of-the-king
+        language: en
     - type: space
       key: space-2
       title: The Two Towers
