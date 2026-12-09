@@ -24,18 +24,3 @@ site:
           path: the-two-towers
           content:
             directory: null
-    - type: section
-      key: section-2
-      title: Docs
-      path: docs
-      icon: circle-book-open
-      children:
-        - type: space
-          key: space-4
-          title: Histoire & LEGOLAND
-          path: histoire-and-legoland
-          default: true
-          draft: true
-          content:
-            directory: null
-            language: fr
