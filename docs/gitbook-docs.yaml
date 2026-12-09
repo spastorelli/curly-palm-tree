@@ -38,3 +38,11 @@ site:
           draft: true
           content:
             directory: ./docs
+        - type: space
+          key: space-4
+          title: Histoire & LEGOLAND
+          path: histoire-and-legoland
+          draft: true
+          content:
+            directory: null
+            language: en
