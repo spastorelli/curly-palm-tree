@@ -15,4 +15,4 @@ site:
       path: the-two-towers
       draft: true
       content:
-        directory: ./the-two-towers
+        directory: null
