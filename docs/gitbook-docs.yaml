@@ -13,6 +13,5 @@ site:
       key: space-2
       title: The Two Towers
       path: the-two-towers
-      draft: true
       content:
         directory: null
