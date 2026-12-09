@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Testing site in staging
+  structure:
+    - type: space
+      key: space-1
+      title: The Return of the King
+      path: the-return-of-the-king
+      default: true
+      content:
+        directory: ./the-return-of-the-king
