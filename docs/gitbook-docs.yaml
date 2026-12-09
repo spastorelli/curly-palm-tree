@@ -9,3 +9,10 @@ site:
       default: true
       content:
         directory: ./the-return-of-the-king
+    - type: space
+      key: space-2
+      title: The Two Towers
+      path: the-two-towers
+      draft: true
+      content:
+        directory: ./the-two-towers
