@@ -24,10 +24,13 @@ site:
           path: the-two-towers
           content:
             directory: null
+            language: en
     - type: section
       key: section-2
       title: The Two Towers
       path: the-two-towers
+      description: ""
+      icon: chess-rook-piece
       children:
         - type: space
           key: space-3
@@ -36,6 +39,7 @@ site:
           default: true
           content:
             directory: null
+            language: en
         - type: space
           key: space-4
           title: The Two Towers (FR)
