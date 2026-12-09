@@ -37,3 +37,11 @@ site:
           draft: true
           content:
             directory: null
+        - type: space
+          key: space-4
+          title: The Two Towers (FR)
+          path: the-two-towers-fr
+          draft: true
+          content:
+            directory: ./the-two-towers/the-two-towers-fr
+            language: fr
